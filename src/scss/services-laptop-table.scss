@@ -1,0 +1,68 @@
+$bg: #ffffff;
+$textCol: #7e7e82;
+$line: #eaeaea;
+$text: #1b1c21;
+
+.services__container-laptop{
+
+  .price-table {
+    width: 100%;
+    padding-left: 24px;
+    padding-right: 24px;
+    border-collapse: separate;
+    border-spacing: 0;
+
+    &__col {
+      text-align: left;
+      padding-bottom: 16px;
+      padding-left: 16px;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 114%;
+      color: $textCol;
+    }
+
+    &__body {
+      background: $bg;
+    }
+
+    &__row td {
+      height: 63px;
+      padding-left: 16px;
+      border-bottom: 1px solid $line;
+      white-space: nowrap;
+      background: transparent;
+    }
+
+    &__row:last-child td {
+      border-bottom: none;
+    }
+  }
+
+  .price-table--text {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 129%;
+    letter-spacing: 0.01em;
+    color: $text;
+    white-space: nowrap;
+  }
+
+  /* верхние углы */
+  .price-table__body tr:first-child td:first-child {
+    border-top-left-radius: 6px;
+  }
+  .price-table__body tr:first-child td:last-child {
+    border-top-right-radius: 6px;
+  }
+
+  /* нижние углы */
+  .price-table__body tr:last-child td:first-child {
+    border-bottom-left-radius: 6px;
+  }
+  .price-table__body tr:last-child td:last-child {
+    border-bottom-right-radius: 6px;
+  }
+
+}
+

@@ -1,0 +1,17 @@
+.modal-call{
+  width: 320px;
+  height: 100%;
+  background-color: white;
+  position: absolute;
+  top: 0;
+  right: -600px;
+  z-index: 100;
+  transition: 0.3s ease;
+  overflow: auto;
+  box-shadow: 16px 0 52px 0 rgba(14,24,80,0.2), -2px 0 50px 0 rgba(69,79,126,0.2);
+}
+
+.modal-call__inner--active{
+  right: 0;
+  position: fixed;
+}

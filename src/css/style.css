@@ -1,0 +1,103 @@
+@import "normalize.css";
+@import "header.css";
+@import "main.css";
+@import "mainH.css";
+@import "brand.css";
+@import "swiper-brand.css";
+@import "media.css";
+@import "aside-menu-Footer.css";
+@import "aside-menu-Header.css";
+@import "aside-menu-Main.css";
+@import "aside-menu-style.css";
+
+@font-face {
+  font-family: 'TTLakes';
+  src: url('../fonts/TTLakes-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+} /* Подключение шрифтов */
+@font-face {
+  font-family: 'TTLakes';
+  src: url('../fonts/TTLakes-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TTLakes';
+  src: url('../fonts/TTLakes-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*--------------------------------------------*/
+
+body{
+  min-width: 320px;
+  overflow-x: hidden;
+  font-family: 'TTLakes', sans-serif;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;                 /* top right bottom left = 0 */
+  background: rgba(255, 255, 255, 0.96);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+}
+
+.overlay--modal-feedback{
+  position: fixed;
+  inset: 0;                 /* top right bottom left = 0 */
+  background: rgba(255, 255, 255, 0.96);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  z-index: 30;
+}
+
+.overlay--modal-call{
+  position: fixed;
+  inset: 0;                 /* top right bottom left = 0 */
+  background: rgba(255, 255, 255, 0.96);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  z-index: 30;
+}
+
+/* когда меню открыто */
+body.menu-open .overlay {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all; /* клики БЛОКИРУЮТСЯ */
+}
+
+body.menu-open--modal-feedback .overlay--modal-feedback {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all; /* клики БЛОКИРУЮТСЯ */
+}
+
+body.menu-open--modal-call .overlay--modal-call {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all; /* клики БЛОКИРУЮТСЯ */
+}
+
+/* блокируем скролл страницы */
+body.menu-open {
+  overflow: hidden;
+}
+
+body.menu-open--modal-call {
+  overflow: hidden;
+}
+
+body.menu-open--modal-feedback {
+  overflow: hidden;
+}

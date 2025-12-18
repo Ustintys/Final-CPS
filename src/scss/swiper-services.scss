@@ -1,0 +1,98 @@
+.swiper-services__card{
+  width: 260px;
+  height: 200px;
+  background: #ffffff;
+  border-radius: 6px;
+  padding-left: 16px;
+  margin-left: 8px;
+}
+.swiper-services {
+  width: 100%;
+  margin-top: 16px;
+  padding-bottom: 20px;
+}
+.swiper-services::part(pagination){
+  position: static;
+  margin-top: 12px;
+}
+.swiper-services::part(bullet) {
+  background: #c7c7c7;
+  opacity: 1;
+  height: 12px;
+  width: 12px;
+}
+.swiper-services::part(bullet-active) {
+  background: #9a9a9a;
+  height: 12px;
+  width: 12px;
+}
+.swiper-services__button{
+  width: 120px;
+  height: 32px;
+  border-radius: 999px;
+  color: #FFf;
+  background-color: #FF3E79;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 17px;
+  margin-right: 16px;
+  text-decoration: none;
+}
+.swiper-services__button::before{
+  content: 'ЗАКАЗАТЬ';
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 200%;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  text-align: right;
+  color: #fff;
+}
+.swiper-services__slide{
+  max-width: 260px;
+}
+.services__container-slider{
+  position: relative;
+}
+.services__container-slider:after{
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 6%;
+  height: 200px;
+  background: linear-gradient(to right, rgba(255, 255, 255, 0), #f8f8f8);
+  z-index: 1;
+}
+
+.services__text-card{
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 129%;
+  letter-spacing: 0.01em;
+  color: #1b1c21;
+  padding-top: 4px;
+}
+
+.services__tit-card{
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 114%;
+  color: #7e7e82;
+  padding-top: 16px;
+}
+
+.services__term-card{
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 114%;
+  color: #7e7e82;
+}
+
+.swiper-services__flex-inner{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}

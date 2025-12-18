@@ -1,17 +1,15 @@
-$bgColor: #24292e;
-$text: #fff;
+@import 'swiper-gadgets.scss';
+@import 'gadgets.scss';
+@import 'swiper-services.scss';
+@import 'services.scss';
+@import 'commercial-info.scss';
+@import 'footer.scss';
+@import 'services-laptop-table.scss';
+@import 'modal-feedback-header.scss';
+@import 'modal-feedback-main.scss';
+@import 'modal-feedback-style.scss';
+@import 'modal-call-style.scss';
+@import 'modal-call-header.scss';
+@import 'modal-call-main.scss';
+@import 'media.scss';
 
-@font-face {
-  font-family: 'Comic';
-  src: url('../fonts/comic.ttf') format('truetype');
-  font-weight: normal;
-  font-style: italic;
-}
-
-body {
-  padding: 1rem;
-  margin: 0;
-  font-family: Comic, sans-serif;
-  background-color: $bgColor;
-  color: $text;
-}

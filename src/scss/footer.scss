@@ -1,0 +1,20 @@
+.footer{
+  background-color: #F8F8F8;
+  border-top: 1px solid #d9fff5;
+  padding-top: 16px;
+  padding-bottom: 16px;
+
+  &__text{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 114%;
+    text-align: center;
+    color: #7e7e82;
+  }
+
+  &__inner{
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+  }
+}
